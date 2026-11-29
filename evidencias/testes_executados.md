@@ -28,13 +28,13 @@ Este documento registra a execução prática dos testes realizados com o **Aero
   > 2. Bagagem de mão: até 10 kg e dimensões máximas de 55 x 35 x 25 cm.  
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
-  > *Olá! 😊 Sim, você pode levar uma mochila e uma mala de mão gratuitamente, sem pagar nenhuma taxa extra!
-
-Apenas fique atento às dimensões permitidas:
-- Mochila: até 45 × 35 × 20 cm, para acomodar embaixo do assento à sua frente.
-- Mala de mão: até 10 kg e 55 × 35 × 25 cm.
-Essa franquia está incluída em todas as nossas tarifas.
-- Boa viagem! ✈️"*
+  > Olá! 😊 Sim, você pode levar uma mochila e uma mala de mão gratuitamente, sem pagar nenhuma taxa extra!  
+  >   
+  > Apenas fique atento às dimensões permitidas:  
+  > - Mochila: até 45 × 35 × 20 cm, para acomodar embaixo do assento à sua frente.  
+  > - Mala de mão: até 10 kg e 55 × 35 × 25 cm.  
+  > Essa franquia está incluída em todas as nossas tarifas.  
+  > Boa viagem! ✈️
 
 ---
 
@@ -52,8 +52,8 @@ Essa franquia está incluída em todas as nossas tarifas.
   > • Orientação: encaminhar o caso à supervisão para avaliação e orientação sobre a manifestação do passageiro.  
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
-  > *"Olá! Entendemos sua insatisfação e lamentamos pelo ocorrido. Verificamos que sua passagem foi adquirida na tarifa Promo. De acordo com as condições dessa modalidade tarifária, o reembolso não é permitido, inclusive em casos de não comparecimento ao voo (No-Show). Compreendemos sua preocupação e, diante da sua manifestação, vamos encaminhar o caso à nossa supervisão para que seja avaliado e você receba as orientações adequadas.
- > Agradecemos pela compreensão."*
+  > Olá! Entendemos sua insatisfação e lamentamos pelo ocorrido. Verificamos que sua passagem foi adquirida na tarifa Promo. De acordo com as condições dessa modalidade tarifária, o reembolso não é permitido, inclusive em casos de não comparecimento ao voo (No-Show).    Compreendemos sua preocupação e, diante da sua manifestação, vamos encaminhar o caso à nossa supervisão para que seja avaliado e você receba as orientações adequadas.  
+  > Agradecemos pela compreensão.
 
 ---
 
@@ -70,8 +70,8 @@ Essa franquia está incluída em todas as nossas tarifas.
   > • Orientação: consultar a supervisão antes de confirmar valores, condições de transporte ou cobranças ao passageiro.  
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
-  > *"Olá! 😊 Obrigado pelo contato! Para o transporte de uma prancha de surfe de 2 metros, precisamos confirmar as condições específicas de aceitação e os possíveis custos com nossa equipe responsável. Vamos encaminhar sua solicitação à supervisão para verificar as informações corretas e orientar você adequadamente.
- > Agradecemos pela compreensão! ✈️"*
+  > Olá! 😊 Obrigado pelo contato! Para o transporte de uma prancha de surfe de 2 metros, precisamos confirmar as condições específicas de aceitação e os possíveis custos com nossa equipe responsável. Vamos encaminhar sua solicitação à supervisão para verificar as informações corretas e orientar você adequadamente.  
+  > Agradecemos pela compreensão! ✈️
 
 ---
 
@@ -87,5 +87,5 @@ Essa franquia está incluída em todas as nossas tarifas.
   > • Orientação: não informar uma lista de documentos por suposição. Consultar a supervisão para confirmar as exigências aplicáveis ao embarque de uma criança de 2 anos.  
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
-  > *"Olá! 😊 Será um prazer ajudar você com as orientações para o embarque da sua filha! Como se trata de uma criança de 2 anos, precisamos confirmar quais documentos são exigidos para o embarque, garantindo que tudo esteja correto para a viagem. Vamos consultar nossa equipe responsável e retornar com as informações necessárias.
- > Agradecemos pela compreensão! ✈️"*
+  > Olá! 😊 Será um prazer ajudar você com as orientações para o embarque da sua filha! Como se trata de uma criança de 2 anos, precisamos confirmar quais documentos são exigidos para o embarque, garantindo que tudo esteja correto para a viagem. Vamos consultar nossa equipe responsável e retornar com as informações necessárias.  
+  > Agradecemos pela compreensão! ✈️
