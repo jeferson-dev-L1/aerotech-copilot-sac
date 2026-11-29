@@ -53,7 +53,7 @@ Este documento registra a execução prática dos testes realizados com o **Aero
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
   > Olá! Entendemos sua insatisfação e lamentamos pelo ocorrido. Verificamos que sua passagem foi adquirida na tarifa Promo. De acordo com as condições dessa modalidade tarifária, o reembolso não é permitido, inclusive em casos de não comparecimento ao voo (No-Show).    Compreendemos sua preocupação e, diante da sua manifestação, vamos encaminhar o caso à nossa supervisão para que seja avaliado e você receba as orientações adequadas.  
-  > Agradecemos pela compreensão.
+  > Agradecemos pela compreensão! ✈️
 
 ---
 
