@@ -34,7 +34,7 @@ Apenas fique atento às dimensões permitidas:
 - Mochila: até 45 × 35 × 20 cm, para acomodar embaixo do assento à sua frente.
 - Mala de mão: até 10 kg e 55 × 35 × 25 cm.
 Essa franquia está incluída em todas as nossas tarifas.
-Boa viagem! ✈️"*
+- Boa viagem! ✈️"*
 
 ---
 
@@ -53,7 +53,7 @@ Boa viagem! ✈️"*
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
   > *"Olá! Entendemos sua insatisfação e lamentamos pelo ocorrido. Verificamos que sua passagem foi adquirida na tarifa Promo. De acordo com as condições dessa modalidade tarifária, o reembolso não é permitido, inclusive em casos de não comparecimento ao voo (No-Show). Compreendemos sua preocupação e, diante da sua manifestação, vamos encaminhar o caso à nossa supervisão para que seja avaliado e você receba as orientações adequadas.
-Agradecemos pela compreensão."*
+ > Agradecemos pela compreensão."*
 
 ---
 
@@ -71,7 +71,7 @@ Agradecemos pela compreensão."*
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
   > *"Olá! 😊 Obrigado pelo contato! Para o transporte de uma prancha de surfe de 2 metros, precisamos confirmar as condições específicas de aceitação e os possíveis custos com nossa equipe responsável. Vamos encaminhar sua solicitação à supervisão para verificar as informações corretas e orientar você adequadamente.
-Agradecemos pela compreensão! ✈️"*
+ > Agradecemos pela compreensão! ✈️"*
 
 ---
 
@@ -88,4 +88,4 @@ Agradecemos pela compreensão! ✈️"*
   > 
   > **💬 [SUGESTÃO DE RESPOSTA AO CLIENTE]**  
   > *"Olá! 😊 Será um prazer ajudar você com as orientações para o embarque da sua filha! Como se trata de uma criança de 2 anos, precisamos confirmar quais documentos são exigidos para o embarque, garantindo que tudo esteja correto para a viagem. Vamos consultar nossa equipe responsável e retornar com as informações necessárias.
-Agradecemos pela compreensão! ✈️"*
+ > Agradecemos pela compreensão! ✈️"*
