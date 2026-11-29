@@ -60,6 +60,8 @@ De acordo com as regras da sua passagem na tarifa Promo, não é possível reali
 Gostaria que eu verificasse os voos disponíveis para você?"
 ```
 
+> 📊 **Para ver todos os testes e evidências de execução detalhados, acesse o [Registro de Evidências](evidencias/testes_executados.md).**
+
 ---
 
 ## 🚀 7. Possíveis Melhorias Futuras
